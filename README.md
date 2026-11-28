@@ -17,6 +17,7 @@ I help engineering and operations teams isolate and fix failing backend endpoint
 - **[LLM Reliability Rescue Demo](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo)** (`CI` passing · FastAPI + strict Pydantic v2 + explicit error states + 11/11 regression tests)
 - **[Agent Runaway Guard Demo](https://github.com/zongsm-cmyk/agent-runaway-guard-demo)** (pre-dispatch tool-loop detection, retry/spend ceilings, deterministic stop conditions)
 - **[CRM Webhook Reliability Proof](https://github.com/zongsm-cmyk/zongsm-cmyk/blob/main/resources/fde/crm-webhook-proof/README.md)** (idempotent batch ingestion, CSV formula sanitization, 18/18 Python regression tests)
+- **[Python SDK & Automation Reliability — Case Study](proofs/proofline-sdk-automation-reliability.md)** (248 local SDK tests + 8 subtests passed; separate 18/18 public CRM regression tests; SDK generation check unresolved). [Request a funded fixed-scope repair](https://contra.com/s/YeUP6oqq-fast-api-webhook-and-n8n-reliability-fix-48h)
 - **[Go-Hybrid Compiler CI Proof](https://github.com/zongsm-cmyk/Go-Hybrid/actions/runs/40126865308)**
 
 ---
