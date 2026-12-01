@@ -11,6 +11,11 @@ I help engineering and operations teams isolate and fix failing backend endpoint
 - **How to start:** Email [`zongsm@gmail.com`](mailto:zongsm@gmail.com?subject=Scoped%20Backend%2FWebhook%20Fix) or book via [Contra Fixed-Scope Service ($150)](https://contra.com/s/YeUP6oqq-fast-api-webhook-and-n8n-reliability-fix-48h). No upfront fee to review your brief; acceptance criteria, timeline, and PayPal Invoice / Contra milestone are agreed before work begins.
 - **Profiles:** [LinkedIn](https://www.linkedin.com/in/mhamed-askoure-1b02b7438/) · [Contra](https://contra.com/mhamed_askoure_rdcfquvb/work) · [Upwork](https://www.upwork.com/freelancers/~01f95546c501a4254e)
 
+## PostgreSQL and data engineering
+
+- **[PostgreSQL slow-query audit — $300 fixed scope](https://github.com/zongsm-cmyk/postgresql-query-optimization-benchmark)**: review up to three queries and sanitized execution plans; written report within 48 hours after agreed scope and suitable diagnostics. The public SQL example is illustrative, not measured client performance. Contact [by email](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow%20Query%20Audit%20-%20%24300) to agree scope and payment before work begins.
+- **[Evidence-gated repository repair study](https://github.com/zongsm-cmyk/gemma4-evidence-gated-repair-study)**: published research code and deterministic retrieval-failure simulations supporting a Kaggle paper submission. Not a Gemma inference benchmark, official competition score or evidence of accepted patches.
+
 ## Verifiable Live & Open-Source Proofs
 
 - **Live AWS Lambda FastAPI Swagger UI:** https://7hjfrxuwyxgke2h7fqhaubykda0benzq.lambda-url.us-east-1.on.aws/docs
@@ -109,7 +114,8 @@ The public engineering proofs are free to inspect. Separate paid downloads are o
 | [Automation ROI Scenario Planner](https://mhamedasskoure.gumroad.com/l/automation-roi-scenario-planner-offline/EARLY30DEV?utm_source=github&utm_medium=profile&utm_campaign=developer_kits_20261124) | $9 | **$6.30 with EARLY30DEV** | Offline automation cost/benefit scenarios, CSV export, printable report and pilot brief. |
 | [CleanQuote Estimation System](https://mhamedasskoure.gumroad.com/l/hblauc?utm_source=github&utm_medium=profile&utm_campaign=developer_kits_20261124) | $14.90 | Regular price | Excel cost/margin estimator and editable proposal/scope templates. |
 | [Freelance Ops Suite](https://mhamedasskoure.gumroad.com/l/freelance-ops-three-pack?utm_source=github&utm_medium=profile&utm_campaign=developer_kits_20261124) | $35 | Regular price | Offline project economics, scope documents, and payment follow-up templates. |
-| [Client Project Billing & Retainer Tracker](https://mhamedasskoure.gumroad.com/l/nndcbg?utm_source=github&utm_medium=profile&utm_campaign=client_billing_tracker_20261124) | $17.50 | Regular price | Offline formula-driven Excel dashboard for client project billing and retainer records; no bank sync. |
+| [AI Business Automation Reliability Kit](https://mhamedasskoure.gumroad.com/l/agxtzr?utm_source=github&utm_medium=profile&utm_campaign=automation_reliability_dec2026) | $39 | Listed price | 15 n8n templates tested with synthetic fixtures, three optional probes and a SQLite ledger. Own n8n instance and manual setup required. |
+| [CSV Reconcile Guard](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=profile&utm_campaign=automation_reliability_dec2026) | $24 | Listed price | Offline exact-text CSV comparison; 15 Linux regression tests, Windows and macOS not verified for this release. |
 
 Coupon `EARLY30DEV` applies only to the three eligible products marked above; it is not a site-wide or engineering-service discount. Confirm applicable taxes and the final payable total at Gumroad checkout. Prefer the bundle over separate purchases when the same included kits are needed; review the included files first.
 
