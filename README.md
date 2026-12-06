@@ -93,6 +93,8 @@ Private implementation details, secrets, session identifiers and proprietary con
 
 ## Free practical resources
 
+- **[Free freelance partial-payment control](resources/gumroad/freelance-partial-payment-control.md)** — Excel SUMIFS example for separating approved work, invoices and cleared receipts; optional disclosed Scope to Cash V3.1 offer ($13.30 with SCOPEDEC30 while available).
+
 - **[Free Python CSV reconciliation preflight: five key-group checks](resources/gumroad/csv-reconciliation-five-case-preflight.md)** — runnable synthetic finance/data fixture, 5/5 assertion pass, manual-review controls and disclosed optional paid toolkit.
 
 - **[Free SaaS budget comparison: email, social scheduling and cloud prototypes](resources/affiliate/budget-saas-comparison-2026-11-27.md)** — published free-plan limits, use-case recommendations and deployment caveats; includes a clearly disclosed Railway referral link that may earn us a commission on qualifying purchases.
