@@ -93,6 +93,8 @@ Private implementation details, secrets, session identifiers and proprietary con
 
 ## Free practical resources
 
+- **[Free Python CSV reconciliation preflight: five key-group checks](resources/gumroad/csv-reconciliation-five-case-preflight.md)** — runnable synthetic finance/data fixture, 5/5 assertion pass, manual-review controls and disclosed optional paid toolkit.
+
 - **[Free SaaS budget comparison: email, social scheduling and cloud prototypes](resources/affiliate/budget-saas-comparison-2026-11-27.md)** — published free-plan limits, use-case recommendations and deployment caveats; includes a clearly disclosed Railway referral link that may earn us a commission on qualifying purchases.
 - **[Free n8n workflow export preflight checklist](resources/gumroad/n8n-workflow-export-preflight-checklist.md)** — a practical ten-step manual review of JSON exports, credential rebinding, dependencies and safe client handoff. No signup; optional independent local auditor is clearly disclosed.
 - **[Free B2B video ad creative brief](resources/gumroad/b2b-video-ad-creative-brief.md)** — a no-signup 15–30s hook, proof, CTA and media-rights checklist, with transparent links to optional $75/$190 custom video services.
@@ -116,7 +118,7 @@ The public engineering proofs are free to inspect. Separate paid downloads are o
 | [CleanQuote Estimation System](https://mhamedasskoure.gumroad.com/l/hblauc?utm_source=github&utm_medium=profile&utm_campaign=developer_kits_20261124) | $14.90 | Regular price | Excel cost/margin estimator and editable proposal/scope templates. |
 | [Freelance Ops Suite](https://mhamedasskoure.gumroad.com/l/freelance-ops-three-pack?utm_source=github&utm_medium=profile&utm_campaign=developer_kits_20261124) | $35 | Regular price | Offline project economics, scope documents, and payment follow-up templates. |
 | [AI Business Automation Reliability Kit](https://mhamedasskoure.gumroad.com/l/agxtzr?utm_source=github&utm_medium=profile&utm_campaign=automation_reliability_dec2026) | $39 | Listed price | 15 n8n templates tested with synthetic fixtures, three optional probes and a SQLite ledger. Own n8n instance and manual setup required. |
-| [CSV Reconcile Guard](https://mhamedasskoure.gumroad.com/l/lssaj/GUARD20?utm_source=github&utm_medium=profile&utm_campaign=csv_reconcile_dec2026&utm_content=developer_kits_discount) | $24 | **$19.20 with GUARD20** while valid | Offline exact-text CSV comparison; 15 Linux regression tests, Windows and macOS not verified for this release. |
+| [CSV Reconcile Guard](https://mhamedasskoure.gumroad.com/l/lssaj/GUARD20?utm_source=github&utm_medium=profile&utm_campaign=csv_guard_reconciliation_20261206&utm_content=developer_kits_discount) | $24 | **$19.20 with GUARD20** while valid | Offline CSV comparison v0.3 with explicit mapping, numeric tolerance and local reports; retained RC passed 47/47 tests on Windows and Linux, live ZIP hash and complete checkout not verified. |
 
 Coupon `EARLY30DEV` applies only to the three eligible products marked above; it is not a site-wide or engineering-service discount. Confirm applicable taxes and the final payable total at Gumroad checkout. Prefer the bundle over separate purchases when the same included kits are needed; review the included files first.
 
