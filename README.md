@@ -93,6 +93,8 @@ Private implementation details, secrets, session identifiers and proprietary con
 
 ## Free practical resources
 
+- **[Agency change-order billing check](resources/gumroad/agency-change-order-billing-check.md)** — free Excel exercise distinguishing approved unbilled work, receivables and cleared cash; optional Scope to Cash V3.1 offer.
+
 - **[Free freelance partial-payment control](resources/gumroad/freelance-partial-payment-control.md)** — Excel SUMIFS example for separating approved work, invoices and cleared receipts; optional disclosed Scope to Cash V3.1 offer ($13.30 with SCOPEDEC30 while available).
 
 - **[Free Python CSV reconciliation preflight: five key-group checks](resources/gumroad/csv-reconciliation-five-case-preflight.md)** — runnable synthetic finance/data fixture, 5/5 assertion pass, manual-review controls and disclosed optional paid toolkit.
