@@ -84,6 +84,10 @@ A fresh Linux run of the retained v0.3 candidate verified its manifest and passe
 
 Engineering portfolio evidence for API/data validation and deterministic reconciliation: isolate duplicate keys instead of guessing a match, use explicit field mappings, preserve inputs and make failures reviewable. This is a synthetic engineering demonstration, not a client engagement or certified financial reconciliation.
 
+## Cost-benefit check before buying
+
+For finance and data teams, at an illustrative labor rate of $40 USD/hour, a one-time $24 USD tool breaks even if it avoids 36 minutes of manual comparison before tax. This is a calculation, not measured savings or a guarantee. Use the free five-case example above to determine whether the workflow fits your exports. The paid toolkit is optional: [review CSV Reconcile Guard, its sample and limitations ($24 USD)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=organic_resource&utm_campaign=csv_roi_checkout_20261207&utm_content=finance_data_break_even). Seller-owned link.
+
 ## Optional paid toolkit — seller disclosure
 
 Askoure Tools publishes CSV Reconcile Guard v0.3, a separate offline Python CLI/optional Tk GUI toolkit with explicit column mapping, numeric tolerance, reusable profiles and JSON/HTML/duplicate-review CSV reports. It reports discrepancies rather than repairing them or certifying accounts. Python 3.10+ required; macOS not verified. The retained v0.3 release candidate passed 47/47 regression tests on each tested Windows and Linux configuration according to its QA record; the live delivery ZIP has not been independently hash-matched in this audit, and full checkout testing remains open.
