@@ -14,6 +14,8 @@ I help engineering and operations teams isolate and fix failing backend endpoint
 
 ## PostgreSQL and data engineering
 
+- **[CSV reconciliation — reproducible Python data-quality proof](resources/gumroad/csv-reconciliation-five-case-preflight.md)**: run a free five-case example for missing transactions, amount changes and ambiguous duplicates. The retained offline CLI candidate passed 47/47 Linux regression tests on December 7, 2026; the live delivery ZIP hash and full checkout remain unverified. Optional [seller-owned CSV Reconcile Guard toolkit ($24 USD)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=profile&utm_campaign=agm_execution_20261207&utm_content=data_engineering_proof). Synthetic engineering evidence, not a client audit.
+
 - **[PostgreSQL slow-query audit — $300 fixed scope](https://github.com/zongsm-cmyk/postgresql-query-optimization-benchmark)**: review up to three queries and sanitized execution plans; written report within 48 hours after agreed scope and suitable diagnostics. The public SQL example is illustrative, not measured client performance. Contact [by email](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow%20Query%20Audit%20-%20%24300) to agree scope and payment before work begins.
 - **[Evidence-gated repository repair study](https://github.com/zongsm-cmyk/gemma4-evidence-gated-repair-study)**: published research code and deterministic retrieval-failure simulations supporting a Kaggle paper submission. Not a Gemma inference benchmark, official competition score or evidence of accepted patches.
 
