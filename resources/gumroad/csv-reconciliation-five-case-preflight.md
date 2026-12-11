@@ -4,7 +4,13 @@ A matching row count is not sufficient evidence that a gateway export reconciles
 
 ## Free reproducible Python example
 
-Save the following as `preflight.py` and run `python preflight.py` with Python 3.10+. It uses only the standard library and fictional in-memory CSVs, with no account, API or purchase required.
+**Try it now (free, no account or payment):** [open the ready-to-run Python demo](csv-reconciliation-five-case-demo.py), then use GitHub’s **Download raw file** button. Save it as `csv-reconciliation-five-case-demo.py` and run:
+
+```sh
+python csv-reconciliation-five-case-demo.py
+```
+
+Python 3.10+ is required; no dependencies or financial data are needed. The demo uses fictional in-memory CSVs and prints five review outcomes. Expected final line: `5/5 PASS`. You can also copy the identical source below. This is an independent free example, not the full paid toolkit.
 
 ```python
 from csv import DictReader
