@@ -92,7 +92,7 @@ Engineering portfolio evidence for API/data validation and deterministic reconci
 
 ## Cost-benefit check before buying
 
-For finance and data teams, at an illustrative labor rate of $40 USD/hour, a one-time $24 USD tool breaks even if it avoids 36 minutes of manual comparison before tax. This is a calculation, not measured savings or a guarantee. Use the free five-case example above to determine whether the workflow fits your exports. The paid toolkit is optional: [review CSV Reconcile Guard, its sample and limitations ($24 USD)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=organic_resource&utm_campaign=csv_roi_checkout_20261207&utm_content=finance_data_break_even). Seller-owned link.
+At an illustrative labor rate of $40 USD/hour, the current **$19.20 one-time price with GUARD20 breaks even after 28.8 minutes** of avoided manual comparison, before applicable tax. This is a calculation, not measured savings or guaranteed ROI. Run the free five-case example first to decide if the workflow fits. If it does, [get CSV Reconcile Guard for $19.20 with GUARD20](https://mhamedasskoure.gumroad.com/l/lssaj/GUARD20?utm_source=github&utm_medium=organic_resource&utm_campaign=csv_price_consistency_20261212&utm_content=break_even_cta). Seller-owned link; the free example remains independent.
 
 ## Optional paid toolkit — seller disclosure
 
