@@ -45,6 +45,13 @@ For a separate runnable example covering missing IDs, amount changes and ambiguo
 
 ## PostgreSQL and data engineering
 
+### CSV preflight: preserve leading zeros in transaction IDs
+
+A fictional gateway ID `00042` and ledger ID `42` are different strings. Converting both to integers hides that discrepancy. Preserve IDs as text and review any normalization rule before joining exports.
+
+[Free worked guide](https://askoure-systems.floot.app/guides/csv-reconciliation-preflight?utm_source=github&utm_medium=organic_profile&utm_campaign=csv_id_text_20261212) · [Optional toolkit from my store ($24 before taxes)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=organic_profile&utm_campaign=csv_id_text_20261212).
+
+
 - **[CSV reconciliation — reproducible Python data-quality proof](resources/gumroad/csv-reconciliation-five-case-preflight.md)**: run a free five-case example for missing transactions, amount changes and ambiguous duplicates. The retained offline CLI candidate passed 47/47 Linux regression tests on December 7, 2026; the live delivery ZIP hash and full checkout remain unverified. Optional [seller-owned CSV Reconcile Guard toolkit ($24 USD)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=profile&utm_campaign=agm_execution_20261207&utm_content=data_engineering_proof). Synthetic engineering evidence, not a client audit.
 
 - **[PostgreSQL slow-query audit — $300 fixed scope](https://github.com/zongsm-cmyk/postgresql-query-optimization-benchmark)**: review up to three queries and sanitized execution plans; written report within 48 hours after agreed scope and suitable diagnostics. The public SQL example is illustrative, not measured client performance. Contact [by email](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow%20Query%20Audit%20-%20%24300) to agree scope and payment before work begins.
