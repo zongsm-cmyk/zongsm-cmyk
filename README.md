@@ -12,6 +12,23 @@ I help engineering and operations teams isolate and fix failing backend endpoint
 - **Inspect the repair proof first:** [LLM Reliability Rescue — funded repair scope and acceptance criteria](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo#funded-pythonapi-reliability-repair--150-contra) · [Merged JSON fix](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/pull/5) · [Successful CI](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/actions/runs/43513079371). Public demo evidence, not a paid-client result.
 - **Profiles:** [LinkedIn](https://www.linkedin.com/in/mhamed-askoure-1b02b7438/) · [Contra](https://contra.com/mhamed_askoure_rdcfquvb/work) · [Upwork](https://www.upwork.com/freelancers/~01f95546c501a4254e)
 
+## CSV reconciliation: when totals match but transactions do not
+
+**Month-end preflight for bookkeepers and data engineers (December 12, 2026).** Two exports can have the same row count and total while individual transactions disagree. Try this fictional example:
+
+| Transaction ID | Gateway USD | Ledger USD | Gateway minus ledger |
+| --- | ---: | ---: | ---: |
+| TX-201 | 100.00 | 100.00 | 0.00 |
+| TX-202 | 75.00 | 70.00 | +5.00 |
+| TX-203 | 25.00 | 30.00 | -5.00 |
+| Total | 200.00 | 200.00 | 0.00 |
+
+A total-only check passes, but two transactions still need review. Before importing: align reporting periods and currencies, preserve IDs as text, check duplicate keys before matching, then compare amounts per ID using decimal arithmetic. Keep the original exports unchanged.
+
+For a separate runnable example covering missing IDs, amount changes and ambiguous duplicates, use the [free five-case Python preflight](resources/gumroad/csv-reconciliation-five-case-preflight.md). No payment or client data required.
+
+**Optional paid tool (seller disclosure):** [CSV Reconcile Guard](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=organic_profile_post&utm_campaign=csv_equal_totals_20261212) compares mapped CSV columns locally and produces exception reports for review. $24 one-time before applicable taxes; Python 3.10+ required. It does not repair records or certify accounts. I publish this toolkit; the free example is independent.
+
 ## PostgreSQL and data engineering
 
 - **[CSV reconciliation — reproducible Python data-quality proof](resources/gumroad/csv-reconciliation-five-case-preflight.md)**: run a free five-case example for missing transactions, amount changes and ambiguous duplicates. The retained offline CLI candidate passed 47/47 Linux regression tests on December 7, 2026; the live delivery ZIP hash and full checkout remain unverified. Optional [seller-owned CSV Reconcile Guard toolkit ($24 USD)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=profile&utm_campaign=agm_execution_20261207&utm_content=data_engineering_proof). Synthetic engineering evidence, not a client audit.
