@@ -12,6 +12,20 @@ I help engineering and operations teams isolate and fix failing backend endpoint
 - **Inspect the repair proof first:** [LLM Reliability Rescue — funded repair scope and acceptance criteria](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo#funded-pythonapi-reliability-repair--150-contra) · [Merged JSON fix](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/pull/5) · [Successful CI](https://github.com/zongsm-cmyk/llm-reliability-rescue-demo/actions/runs/43513079371). Public demo evidence, not a paid-client result.
 - **Profiles:** [LinkedIn](https://www.linkedin.com/in/mhamed-askoure-1b02b7438/) · [Contra](https://contra.com/mhamed_askoure_rdcfquvb/work) · [Upwork](https://www.upwork.com/freelancers/~01f95546c501a4254e)
 
+## CSV duplicate keys: why a join can inflate reconciliation totals
+
+**Practical check for finance and data teams — December 12, 2026.** Suppose a fictional gateway export contains transaction TX-301 for $75 once, while the ledger contains the same ID and amount twice. A join on transaction ID returns two matching rows; summing the joined gateway amount then gives $150 instead of the original $75. Neither joined row is evidence of a valid second payment.
+
+Before matching exports:
+
+1. Count occurrences of each transaction ID in each file.
+2. Set aside non-unique keys for manual review; do not automatically delete duplicates.
+3. Compare unique IDs and amounts separately, preserving both original files.
+
+Try the [free runnable five-case CSV example](resources/gumroad/csv-reconciliation-five-case-preflight.md), which includes an ambiguous duplicate, missing IDs and an amount difference. It requires Python 3.10+ and no real financial data.
+
+**Optional paid toolkit from my store:** [CSV Reconcile Guard — local exception reports ($24 one-time, before applicable taxes)](https://mhamedasskoure.gumroad.com/l/lssaj?utm_source=github&utm_medium=organic_profile_post&utm_campaign=csv_duplicate_keys_20261212&utm_content=duplicate_join_example). Compare mapped CSV columns and review exceptions without modifying source files. Python 3.10+ required; this is a comparison tool, not an accounting certification or automatic repair. The example above is illustrative and independent of purchase.
+
 ## CSV reconciliation: when totals match but transactions do not
 
 **Month-end preflight for bookkeepers and data engineers (December 12, 2026).** Two exports can have the same row count and total while individual transactions disagree. Try this fictional example:
